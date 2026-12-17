@@ -1,7 +1,7 @@
 # Titre du jeu
 ## Lfe beater
 
-Phrase choc : ...
+Phrase choc : Beat the rythme out of them!
 
 - Type de projet : jeu vidéo
 - Auteur : Victor deschênes
@@ -65,20 +65,30 @@ Ce qui est important pour ce public : De montrer au monde qu'il faut accepter qu
 
 Insérez l'image ici
 
-- Style visuel (pixel art, 2D dessiné, 3D, etc.) et pourquoi il convient au jeu : ...
-- Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : ...
+- Style visuel (pixel art, 2D dessiné, 3D, etc.) et pourquoi il convient au jeu : 2d art, pixel art et dialogue
+- Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : Monochrome et coloré
     - Quel est le lien avec le projet? ...
-- Typographies (au moins 2 graisses, pour le titre et l'interface) : ...
+- Typographies (au moins 2 graisses, pour le titre et l'interface) : pixaliser
     - Quel est le lien avec le projet? ...
-- Ambiance sonore et musique : ...
+- Ambiance sonore et musique : diverse (rock, ckassique, pop, country, jazz, etc)
+
 
 ## 4. La maquette
 
-- Croquis de l'interface (écran principal, HUD, menu) :
+- Croquis de l'interface (écran principal, HUD, menu) :<img width="1920" height="1080" alt="game" src="https://github.com/user-attachments/assets/ab9fe5d7-8a21-4b73-94c5-804b810236ec" />
 
-Insérez l'image ici
+
 
 - Diagramme des mécaniques ou phases de jeu (phases, conditions de transition, victoire et défaite) :
+- - Phase 1 : Au début, le jeu est monotone et silencieux, on peut attaquer, parrer (utiliser un boutton au moment qu'on se fait toucher.), contrer (attaquer en meme temps de l'ennemis pis donne pouvoir or some shit.) et esquivé.(règles, contrôles, interface)
+    - Transition vers la phase 2 : termination du premier niveaux tutoriel 
+- Phase 2 : la musique et le décor sont plus vives et "vivant". Maintenant certain ennemis vont utiliser des attaque que seulement certain type d'offense ou défense peut être utiliser. (règles, contrôles, interface)
+    - Transition vers la phase suivante ou la fin : 
+- Phase 3 : cercle social: après chaque stage tu reviens au "QC" pis tous les boss que tu as battu vont être là. Parler avec eux et développer permet de développer des habiletés nécessaires pour progresser et des uniques skills (vampirisme, hyper armor, boost, etc) qui permettra de trouver un style de jeux plus intéressant
+- Condition de victoire : battre des niveaux avec des ennemis puis il y aura un boss, par niveaux. 
+- Condition de défaite : point de vie atteint 0
+- Mécanique cœur : le tempo des ennemis et l'adaptation du joueur au tempo
+- Mécanique secondaire : les ennemis attaque sur un tempo de musique ( 2x 0.5x speed ou off beat) mais pas le joueur.
 
 Insérez l'image ici
 
@@ -86,56 +96,56 @@ Insérez l'image ici
 
 ### Préproduction
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
+- Tâche : batir les personnage a partir de la music choisi
+- Tâche : de solidifier le style visuel
+- Tâche : et de "polish" les mécanique
 - Intervenants : ...
-- Livrable de fin de phase : ...
+- Livrable de fin de phase : moodboard du jeu
 
 ### Production
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
+- Tâche : commencer la programmation du jeux (mécanique base = tempo) 
+- Tâche : créer les sprite 
+- Tâche : créer les sound effect
 - Intervenants : ...
-- Livrable de fin de phase : ...
+- Livrable de fin de phase : prototype du jeux
 
 ### Postproduction
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...
-- Livrable de fin de phase : ...
+- Tâche : finalisation des mécanique
+- Tâche : finalisation du jeu
+- Tâche : play testing
+- Intervenants : 
+- Livrable de fin de phase : publication démo
 
 ### Opération
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
+- Tâche : fixer des bugs
+- Tâche : Quality of life
+- Tâche : paramètres supplémentaire pour aider certain joueurs 
 - Intervenants : ...
-- Livrable (ou mesure de succès) : ...
+- Livrable (ou mesure de succès) : publication du jeu complet
 
 ### Les risques
 
-- Risque 1 : ... (solution : ...)
-- Risque 2 : ... (solution : ...)
+- Risque 1 : Les personnes avec une difficulté auditive (solution : Pour console mettre des vibration sur la manette pour indiquer le beat)
+- Risque 2 : problème épileptique  (solution : mettre un paramètre qui enlève les changements de couleur rapide)
 
 ## 6. Le plan de financement
 
 | Palier | Récompense |
 |---|---|
-| 1 | ... |
-| 2 | ... |
-| 3 | ... |
+| 1 | Mode "infinie" (grind)|
+| 2 | Side quest pour unlock boss comme personnage jouable|
+| 3 | modifiers dans le story mode|
 
-- Promotion de la campagne (1 stratégie) : ... (pourquoi elle rejoint le public cible : ...)
+- Promotion de la campagne (1 stratégie) : annonce et réseaux sociaux (pourquoi elle rejoint le public cible : ...)
 
 ## 7. La conclusion
 
-- Ce qui rend le projet innovant : ...
-- Ce qui le distingue de la concurrence : ...
-- Pourquoi il pourrait attirer des contributeurs : ...
+- Ce qui rend le projet innovant : est la diversité que le jeu peu fournir au joueur
+- Ce qui le distingue de la concurrence : un jeu de combat rythmer en 2D
+- Pourquoi il pourrait attirer des contributeurs : le style visuel et les mécanique
 
 ## 8. Sources et crédits
 
