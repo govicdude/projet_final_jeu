@@ -1,5 +1,5 @@
 # Titre du jeu
-## Lfe beater
+## Life beater
 
 Phrase choc : Beat the rythme out of them!
 
